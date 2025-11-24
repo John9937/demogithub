@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pinoy Food</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff7ee;
+    }
+
+     header {
+      background: #ff8c42;
+      color: white;
+      padding: 15px;
+    }
+
+     header h1 {
+      margin: 0;
+    }
+
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 15px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+     @media (max-width: 768px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 10px 12px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+    }
+
+    .card img {
+      width: 30%;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 10px 15px;
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+     .social a {
+      color: white;
+      margin-right: 10px;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <h1>Joh's Recipe Filipino Food Blog</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#recipes">Recipes</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+    <main id="home">
+    <section>
+      <p>Welcome to Simple Filipino Food Blog - easy Pinoy recipes you can cook at home.</p>
+    </section>
+
+
+    <section id="recipes" class="layout">
+
+      <div>
+        <h2>Featured Recipes</h2>
+
+  
+        <article class="card">
+          <h3>Chicken Adobo</h3>
+          <p>
+            A classic Filipino dish made with chicken simmered in soy sauce, vinegar, garlic,
+            and pepper. Masarap kapag may kasamang rice.
+          </p>
+
+ 
+          <img src="adobo.jpg" alt="Chicken adobo with rice">
+
+          <h4>Ingredients</h4>
+          <ul>
+            <li>Chicken pieces (manok)</li>
+            <li>Soy sauce (toyo)</li>
+            <li>Vinegar (suka)</li>
+            <li>Garlic (bawang)</li>
+            <li>Peppercorn (pamintang buo)</li>
+            <li>Bay leaves (dahon ng laurel)</li>
+            <li>Water and a little sugar (optional)</li>
+          </ul>
+
+        
+        </article>
+
+      
+        <article class="card">
+          <h3>Sinigang na Baboy</h3>
+          <p>
+            A sour Filipino soup made with pork and vegetables in tamarind broth.
+            Perfect for rainy days.
+          </p>
+
+          <img src="sinigang.jpg" alt="Sinigang soup">
+
+          <h4>Ingredients</h4>
+          <ul>
+            <li>Pork (baboy)</li>
+            <li>Sinigang mix (sampalok)</li>
+            <li>Radish (labanos)</li>
+            <li>String beans (sitaw)</li>
+            <li>Kangkong</li>
+            <li>Tomatoes</li>
+            <li>Onion</li>
+            <li>Salt or patis</li>
+          </ul>
+
+          
+        </article>
+      </div>
+
+
+      <aside>
+        <h2>Featured Ingredients</h2>
+
+        <div class="card">
+          <h3>Toyo at Suka</h3>
+          <img src="toyosuka.jpg" alt="Soy sauce and vinegar bottles">
+          <p>
+            Soy sauce and vinegar are used in adobo, marinades, and many Filipino dishes.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Sinigang Mix</h3>
+          <img src="sinigangmix.jpg" alt="Sinigang mix">
+          <p>
+            Tamarind soup base used to make the sour broth for Filipino sinigang.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+  
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        This blog shares simple Filipino recipes for students and busy people.
+        Ingredients are easy to find and cooking steps are beginner-friendly.
+      </p>
+    </section>
+
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can send a message or recipe request using this simple form.</p>
+      <form>
+        <p>
+          <label for="name">Name:</label><br>
+          <input id="name" type="text" placeholder="Your name">
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input id="email" type="email" placeholder="you@example.com">
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" rows="3" placeholder="Type your message here..."></textarea>
+        </p>
+        <button type="button" onclick="alert('Thank you for your message!')">
+          Send
+        </button>
+      </form>
+    </section>
+  </main>
+
+  
+
+</body>
+
+<footer>
+    <div>© <span id="year"></span>Filipino Food Blog</div>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </footer> 
+</html>
